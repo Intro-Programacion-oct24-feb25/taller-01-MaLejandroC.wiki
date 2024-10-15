@@ -23,5 +23,20 @@ y seleccionamos las casillas del inferior de la ventana
 ![image](https://github.com/user-attachments/assets/cbabd856-77dc-4e09-b506-308ff0ebbbb9)
 6. finalizamos la instalación y eso seria todo.
 ![image](https://github.com/user-attachments/assets/41817e25-25e1-4b18-ab89-d0e7f90d735a)
+# INSTALACION DE PYCHARM
+1. Abrimos en el navegador el siguiente link: https://www.jetbrains.com/es-es/pycharm/download/?section=windows y descargamos 
+![image](https://github.com/user-attachments/assets/6e85063c-6fd3-4ccd-b60f-ba05f378e3fd)
+2.abrimos el instalador 
+![image](https://github.com/user-attachments/assets/d9ee7add-c481-4504-818e-56bf41a07438)
+3.Clickeamos en next y verificamos la carpeta de descarga que sea la correcta 
+![image](https://github.com/user-attachments/assets/5dc4fd61-0847-4470-8ccc-eb22bd90ab2e)
+4. seleccionamos todas las opciones en el nuevo apartado y le damos next 
+![image](https://github.com/user-attachments/assets/800e8d61-5a8e-4209-87fc-50ef3f42317b)
+5.Buscamos el Python 3.9 que tenemos instalado y iniciamos la instalación 
+![image](https://github.com/user-attachments/assets/e0203688-1c81-45f3-87a0-ac0bdcd1de28)
+6. esperamos la instalacion 
+![image](https://github.com/user-attachments/assets/0210e7a3-70a5-4fa2-854a-739229d9f1b1)
+7. reinciamos para finalizar y eso seria todo. 
+![image](https://github.com/user-attachments/assets/a4b1cacd-6361-4e8a-a9f0-ff67e207133d)
 
 
