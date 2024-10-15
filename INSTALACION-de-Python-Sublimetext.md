@@ -1,4 +1,4 @@
-# Instalacion de phyton
+# Instalacion de python
 1. Abrimos el siguiente link: https://python.org/downloads/release/python-3910/
 ![image](https://github.com/user-attachments/assets/50e883f5-d86d-4277-b5fd-94dc540e3a5c)
 2. Bajamos un poco y clickeamos en
