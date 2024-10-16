@@ -6,7 +6,7 @@ en esta interfaz, buscamos las opciones señaladas y descargamos ese archivo.
 2.Clickeamos el archivo descargado, y se nos abrirá el instalador 
 ![image](https://github.com/user-attachments/assets/a2345272-addf-4cd9-82b5-88d109f23998)
 3.**Next** y luego verificamos que la carpeta de instalación sea la misma y le damos **next** nuevamente.
-![image](https://github.com/user-attachments/assets/7faccec3-ab61-4c0b-bc8d-d638d87e1699)
+![Captura de pantalla (161)](https://github.com/user-attachments/assets/1c02f2bb-019e-4ac7-8754-be2834cc569b)
 4.Esperamos la instalación.
 ![image](https://github.com/user-attachments/assets/5629a2c3-de92-4966-a98d-eabb3ab1d9e0)
 
@@ -20,7 +20,7 @@ en esta interfaz, buscamos las opciones señaladas y descargamos ese archivo.
 3.Aceptamos terminos y damos en **next**
 ![image](https://github.com/user-attachments/assets/dfd096fc-b290-4daa-98d2-43e4f8f7eb27)
 4.Verificamos las carpetas donde se instalara 
-![image](https://github.com/user-attachments/assets/b5f0c215-feba-4025-8708-8dccd98a3075)
+![Captura de pantalla (197)](https://github.com/user-attachments/assets/826b4767-5ab1-40a0-a0a8-ebc3f1779829)
 5. Instalamos 
 ![image](https://github.com/user-attachments/assets/4445c41b-8ff3-4056-8b89-7bacfe4b55b6)
 ![image](https://github.com/user-attachments/assets/087e6977-9868-406f-94ec-f0ac58adf3c6)
